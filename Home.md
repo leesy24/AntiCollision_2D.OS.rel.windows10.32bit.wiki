@@ -12,3 +12,10 @@ Welcome to the AntiCollision_2D.OS.rel.windows10.32bit wiki!
 * [7. 빠른 시작 켜기 옵션 끄기](7.-빠른-시작-켜기-옵션-끄기)
 * [8. CPU 사용량 줄이기](8.-CPU-사용량-줄이기)
 * [9. Internet Explorer 기능 끄기](9.-Internet-Explorer-기능-끄기)
+
+#### Anti Collision 2D system용 산업용 PC의 OS 이미지 backup 방법
+* [1. LAN 카드의 설정 제거]
+* [2. OS 드라이브(C:\)의 필요없는 파일 삭제]
+* [3. WinClon을 이용한 OS 이미지 backup]
+
+--- 끝 ---
