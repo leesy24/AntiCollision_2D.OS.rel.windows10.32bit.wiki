@@ -11,8 +11,9 @@ Welcome to the AntiCollision_2D.OS.rel.windows10.32bit wiki!
 * [6. Ping에 대한 echo 기능 켜기](6.-Ping에-대한-echo-기능-켜기)
 * [7. 빠른 시작 켜기 옵션 끄기](7.-빠른-시작-켜기-옵션-끄기)
 * [8. CPU 사용량 줄이기](8.-CPU-사용량-줄이기)
-* [9. 구글 크롬 삭제](9.-구글-크롬-삭제)
-* [10. Internet Explorer 기능 끄기](10.-Internet-Explorer-기능-끄기)
+* [9. Wireshark 설치](9.-Wireshark-설치)
+* [10. 구글 크롬 삭제](10.-구글-크롬-삭제)
+* [11. Internet Explorer 기능 끄기](11.-Internet-Explorer-기능-끄기)
 
 #### Anti Collision 2D system용 산업용 PC의 OS 이미지 backup 방법
 * [1. LAN 카드의 설정 제거](1.-LAN-카드의-설정-제거)
