@@ -6,6 +6,7 @@ Welcome to the AntiCollision_2D.OS.rel.windows10.32bit wiki!
 1. [구글 크롬 설치](구글-크롬-설치)
 1. [TightVNC 설치 및 설정](TightVNC-설치-및-설정)
 1. [Wireshark 설치](Wireshark-설치)
+1. [PuTTY 설치](PuTTY-설치)
 1. [Radeon RAMDisk 설치 및 설정](Radeon-RAMDisk-설치-및-설정)
 1. [AC 전원 오프 온 할때 부팅 중단되지 않도록 리커버리 모드 기능 끄기](AC-전원-오프-온-할때-부팅-중단되지-않도록-리커버리-모드-기능-끄기)
 1. [네트워크 아답터의 IPv6 기능 끄기](네트워크-아답터의-IPv6-기능-끄기)
