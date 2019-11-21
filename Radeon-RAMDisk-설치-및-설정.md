@@ -31,7 +31,7 @@
 [[images/Install_Config_Radeon_RAMDisk/6-3.png]]
 - "Allow Image file to be saved in non System Drives"의 체크박스 선택<br>
 [[images/Install_Config_Radeon_RAMDisk/6-4.png]]
-- Load/Save 탭 부분의 "Image File to use for New Disk or to Load existing image" 입력 창의 "C:"로 되어있는지 확인<br>
+- Load/Save 탭 부분의 "Image File to use for New Disk or to Load existing image" 입력 창의 파일 경로가 "C:"로 되어있는지 확인<br>
 [[images/Install_Config_Radeon_RAMDisk/6-5.png]]
 
 <div class="pagebreak"></div>
